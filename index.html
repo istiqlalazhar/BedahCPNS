@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ruang Belajar Bedah CPNS</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    />
+    <link rel="icon" href="gambar/ikon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="tp">
+        <a class="lg" href="#materi"><img src="gambar/logo.png" alt="Bedah CPNS" width="200" height="72" /></a
+        ><button type="button" id="keluar" hidden>Keluar</button>
+      </div>
+      <h1 id="jd">Ruang Belajar</h1>
+      <p id="sb"></p>
+      <p class="no" id="no"></p>
+      <a id="bk" href="#materi" hidden>Kembali ke semua materi</a>
+    </header>
+    <div class="bar" id="bar" hidden>
+      <nav id="nav" aria-label="Model soal"></nav>
+      <div class="pr">
+        <span>Terjawab <b id="dj">0</b> dari 50</span><span id="sk"></span
+        ><button type="button" id="semua">Buka semua</button><button type="button" id="ulang">Ulangi</button>
+      </div>
+    </div>
+    <main id="isi"></main>
+    <footer>
+      Bedah CPNS. Soal latihan mandiri, bukan bocoran ujian, dan tidak berafiliasi dengan BKN maupun
+      Kementerian PANRB.
+    </footer>
+    <script src="js/materi.js"></script>
+    <script src="js/akses.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
